@@ -64,4 +64,6 @@ Before you run the game:
 Add a camera to the scene  
 Go to **Project>Project Settings>Input Map** and add a input key binding named 'Attack' to remove errors  
   
-Now you are free to run your game!!!    
+Now you are free to run your game!!!  
+  
+Next: [Adding Items to Inventory](https://github.com/ArtistSaihaan/ArrayRPG-Beta-Godot/wiki/Adding-Items-to-Inventory)     
