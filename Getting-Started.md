@@ -36,4 +36,6 @@ Activate the ArrayRPG Plugin by clicking on enable button
   
 ![Image of Godot Project Settings](https://picc.io/Q4s6Zno.png)  
   
-**Now you can use ArrayRPG Plugin!**
+**Now you can use ArrayRPG Plugin!**  
+  
+Next: [Creating a New Scene and Setting up Character](https://github.com/ArtistSaihaan/ArrayRPG-Beta-Godot/wiki/Creating-a-New-Scene-and-Setup-Character) 
