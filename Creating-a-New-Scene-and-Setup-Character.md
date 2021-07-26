@@ -1,0 +1,1 @@
+Now you will learn how to create new empty scene which is able to work with this plugin
