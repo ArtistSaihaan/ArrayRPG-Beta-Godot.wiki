@@ -34,4 +34,6 @@ The Code Should Look like this:
   
 This bit of code takes reference of Inventory Node and this node has a variable called 'playerinventory' which has all our inventory data stored in it so this will print our whole inventory.
 
-**Now you know how to put items in Player's bagpack** 
+**Now you know how to put items in Player's bagpack**  
+  
+Next: [Adding a NPC](https://github.com/ArtistSaihaan/ArrayRPG-Beta-Godot/wiki/Making-a-NPC) 
